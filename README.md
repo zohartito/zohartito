@@ -14,9 +14,9 @@ and build it by directing AI coding agents: I write the spec, review the code an
 
 **Where the two meet**
 
-For Strata, a weather research station I designed in studio, I scripted the fabrication files: the 524 laser-cut
-pieces of the 1:24 model were packed onto 9 plywood sheets instead of 15, and the façade panels were rebuilt as
-solids for 3D printing.
+For Strata, a weather research station from studio, Python scripts built to my specs prepared the fabrication files:
+524 modeled wall pieces of the 1:24 model were laid out on nine 12 × 12 in plywood sheets for laser cutting, and the
+facade panels were rebuilt as solids for 3D printing.
 
 **Open source**
 
@@ -26,5 +26,5 @@ solids for 3D printing.
 - [handoff](https://github.com/zohartito/handoff) ([npm](https://www.npmjs.com/package/@zohartito/handoff)):
   carries a coding task's state between AI coding tools.
 
-Looking for a paid Summer 2027 internship, in architecture or in software and AI.
+Available Summer 2027 for paid work in architecture, or in software and AI.
 [Portfolio](https://www.zohartito.com) · [LinkedIn](https://www.linkedin.com/in/zohartito/) · zohar@zohartito.com
